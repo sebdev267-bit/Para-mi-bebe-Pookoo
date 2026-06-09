@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Un Gran Día ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="menu">
+        <h1>✨ Un Gran Día ✨</h1>
+        <p>Una aventura especial para ti ❤️</p>
+        <button id="startBtn">Comenzar</button>
+    </div>
+
+    <div id="game" style="display:none;">
+
+        <div id="player">
+            <img id="playerImg" src="assets/foto1.jpg">
+        </div>
+
+        <!-- OBJETOS -->
+
+        <div class="heart" data-premio="0" style="left:100px;top:150px;">☀️</div>
+
+        <div class="heart" data-premio="1" style="left:250px;top:250px;">🌷</div>
+
+        <div class="heart" data-premio="2" style="left:400px;top:150px;">✨</div>
+
+        <div class="heart" data-premio="3" style="left:550px;top:250px;">🌈</div>
+
+        <div class="heart" data-premio="4" style="left:700px;top:150px;">💖</div>
+
+        <div class="heart" data-premio="5" style="left:200px;top:420px;">🎨</div>
+
+        <div class="heart" data-premio="6" style="left:450px;top:500px;">💆</div>
+
+        <div class="heart" data-premio="7" style="left:700px;top:420px;">🧺</div>
+
+        <!-- CONTROLES -->
+
+        <div id="controls">
+
+            <button id="up">↑</button>
+
+            <div class="middle-row">
+                <button id="left">←</button>
+                <button id="right">→</button>
+            </div>
+
+            <button id="down">↓</button>
+
+        </div>
+
+    </div>
+
+    <div id="overlay"></div>
+
+    <div id="card">
+
+        <h2 id="cardTitle"></h2>
+
+        <p id="cardText"></p>
+
+        <button onclick="cerrarCard()">
+            Cerrar
+        </button>
+
+        <button
+            id="cartaBtn"
+            onclick="abrirCarta()"
+            style="display:none;">
+            Abrir Carta 💌
+        </button>
+
+    </div>
+
+    <script src="game.js"></script>
+
+</body>
+</html>
